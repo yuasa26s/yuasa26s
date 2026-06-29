@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Aya
 
-<!--
-**yuasa26s/yuasa26s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+インフラエンジニアとしての経験を活かしながら、開発エンジニアを目指して個人開発を続けています。
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Frontend：React / TypeScript / Next.js
+- Backend：Python / FastAPI
+- Infrastructure：Linux / Docker / GitHub
+
+## 🚀 Main Projects
+
+- 📒 家計簿アプリ
+- ✈️ Travel Trip Note
+- 🌤 AI Weather Agent
+
+## 🌱 Currently Learning
+
+- REST API
+- React
+- FastAPI
+- Docker
+- クリーンなコード設計
+
+## 📫 Portfolio
+
+https://meari-alpaca.com/
