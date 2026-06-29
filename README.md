@@ -5,14 +5,19 @@
 ## 🛠 Tech Stack
 
 - Frontend：React / TypeScript / Next.js
-- Backend：Python / FastAPI
-- Infrastructure：Linux / Docker / GitHub
+- Backend：Python / FastAPI / Dgango
+- DB : MySQL / PostgreSQL / Firebase 
+- Infrastructure：Linux / Docker / GitHub / AWS / nginx / Vitest / 
 
 ## 🚀 Main Projects
 
 - 📒 家計簿アプリ
-- ✈️ Travel Trip Note
-- 🌤 AI Weather Agent
+- ✈️ Travel Trip Note (チーム開発 / バックエンド担当) 
+- 🌤 AI Weather Agent (チーム開発 / バックエンド担当) 
+- 🐧 自己紹介
+- ❓ しつもんナビ (チーム開発 / バックエンド担当) 
+- ✐ TODO アプリ 
+- 🦒 psycopg2 データ抽出
 
 ## 🌱 Currently Learning
 
@@ -24,4 +29,4 @@
 
 ## 📫 Portfolio
 
-https://meari-alpaca.com/
+
